@@ -1,0 +1,21 @@
+{
+  "productName": "Multiview Viewer",
+  "version": "0.1.0",
+  "identifier": "dev.local.multiview",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "マルチビュー ローカルホストビュアー",
+        "width": 393,
+        "height": 852
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": { "active": true, "icon": ["icons/icon.png", "icons/icon.ico"] }
+}
