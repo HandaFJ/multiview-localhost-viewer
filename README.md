@@ -1,5 +1,7 @@
 # マルチビュー ローカルホストビュアー
 
+<img width="1010" height="1928" alt="app" src="https://github.com/user-attachments/assets/6e96c482-c9e4-4adb-a12b-a993de22fb78" />
+
 ローカルで稼働中の HTTP サーバーを検出し、サイトをポートごとの別ウィンドウで同時に表示するデスクトップアプリです (Tauri / Rust)。
 
 ## 特徴
